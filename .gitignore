@@ -1,0 +1,29 @@
+# Archivos de configuración con credenciales
+config.env
+
+# Archivos temporales de Excel
+material/~$*.xlsx
+
+# Archivos Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Entornos virtuales
+venv/
+env/
+ENV/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+

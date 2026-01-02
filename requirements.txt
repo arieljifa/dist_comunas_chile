@@ -1,0 +1,5 @@
+pandas
+openpyxl
+thefuzz
+python-Levenshtein
+googlemaps
